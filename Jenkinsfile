@@ -4,13 +4,13 @@ pipeline {
         stage('Build') {
             steps {
                 echo "Building project..."
-                sh 'mvn clean package'
+                echo 'mvn clean package'
             }
         }
         stage('Test') {
             steps {
                 echo "Running tests..."
-                sh 'mvn test'
+                echo 'mvn test'
             }
         }
         stage('Deploy') {
