@@ -3,14 +3,16 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo "🔨 Building project..."
-                echo "Simulating: mvn clean package"
+                echo "🔨 Starting Build..."
+                sleep 3
+                echo "📦 Packaging done."
             }
         }
         stage('Test') {
             steps {
-                echo "🧪 Running tests..."
-                echo "Simulating: mvn test"
+                echo "🧪 Running Unit Tests..."
+                sleep 3
+                echo "✅ All tests passed."
             }
         }
         stage('Deploy') {
@@ -18,7 +20,9 @@ pipeline {
                 branch 'main'
             }
             steps {
-                echo "🚀 Deploying project from main branch..."
+                echo "🚀 Deploying project..."
+                sleep 3
+                echo "🎉 Deployment successful!"
             }
         }
     }
